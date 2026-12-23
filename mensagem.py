@@ -1,2 +1,3 @@
-mensagem = "Hello Wolrd! Utilizando o git no VScode"
+mensagem = "Hello World!"
 print(mensagem)
+print("Nova feature adicionada!")
